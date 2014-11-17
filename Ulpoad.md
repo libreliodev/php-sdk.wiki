@@ -1,4 +1,4 @@
-All publications and assets need to be uploaded to our  server (if you are using Librelio's Developer or Publisher [plans](http://www.librelio.com/#pricing) ), or to a server you will need to set up otherwise.
+All publications and assets need to be uploaded to our  server (if you are using Librelio's Developer or Publisher [plans](http://www.librelio.com/#pricing) ).
 
 ### Directories
 
@@ -9,13 +9,6 @@ There should be directory for each publication. Inside this directory, a specifi
     montagne_365
     ...
 
-
-### PDF files
-
-Before uploading pdf files, it is recommended to optimize them. Here are some guidelines that will ensure proper rendering:
-* color space: RGB
-* pdf version: 1.6
-* image resolution: 150 dpi
 
 
 Inside each directory, there should be one or 2 pdf files with the same name as the directory, plus a suffix, for example:
