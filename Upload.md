@@ -1,6 +1,6 @@
 All publications and assets need to be uploaded to our  server (if you are using Librelio's Developer or Publisher [plans](http://www.librelio.com/#pricing) ).
 
-### Directories
+### Naming & Directories
 
 There should be directory for each publication. Inside this directory, a specific directory for each issue should be created, for example:
 
@@ -13,13 +13,20 @@ There should be directory for each publication. Inside this directory, a specifi
 
 Inside each directory, there should be one or 2 pdf files with the same name as the directory, plus a suffix, for example:
 
-    montagne_363.pdf (free sample)
+    montagne_363.pdf (free preview)
     montagne_363_.pdf (the final underscore before .pdf means that this is a paid issue)
 
 If an issue is free, do not put the final underscore, and put only one pdf, for example:
 
     montagne_special2.pdf (free issue)
  
+When using subscriptions, if users should be prevented from downloading issues released outside of the subscription period, add the release date in `_YYYYMMDD`format at the end of the directory and file name, for example: 
+
+    montagne363_20140120/montagne363_20140120.pdf (free preview)
+    montagne363_20140120/montagne363_20140120_.pdf (paid magazine)
+
+
+
 
 ### Assets
 
@@ -42,5 +49,4 @@ The following elements need to be entered for each new issue:
 * Title: issue title (for example Wind 367)
 * Subtitle: issue subtitle (for example Summer 2012)
 * FileName: name of the issue and containing directory, for example wind_371/wind_371_.pdf 
-* IssueDate: date of publication, under the form YY-MM-DDDD
-* Description (optional) : description of the issue
+* Description (optional) : description of the issue; if this filed is empty, a magazine preview should be provided, otherwise not.
