@@ -12,6 +12,7 @@ There should be directory for each publication. Inside this directory, a specifi
 
 
 Allowed characters are 0-9,a-z,and _.
+
 Inside each directory, there should be one or 2 pdf files with the same name as the directory, plus a suffix, for example:
 
     montagne_363.pdf (free preview)
